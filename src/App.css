@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  color: white;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #0d1117; /* Fallback color */
+  background-image: radial-gradient(circle, #162232 0%, #0d1117 70%);
+  overflow: hidden; /* Hide scrollbars */
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 100vh;
+  text-align: center;
+}
+
+.score-display {
+  font-size: 2.5em;
+}
+
+.tapper-zone {
+  cursor: pointer;
+  user-select: none;
+}
+
+.tapper-coin {
+  width: 250px;
+  height: 250px;
+  transition: transform 0.1s ease; /* Smooth transition for clicks */
+}
+
+.tapper-zone:active .tapper-coin {
+  transform: scale(0.95); /* Shrink the coin slightly on click */
+}
